@@ -1,0 +1,6 @@
+{
+  "name": "Dr. Rajeev's Clinic - Smart Booking & Live Token Management",
+  "description": "Smart clinic booking, live real-time token queue management, and secure prescription portal for Dr. Rajeev's Skin Clinic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
